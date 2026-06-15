@@ -1,0 +1,6 @@
+{
+  "name": "Movie Tracker",
+  "description": "Manage your cinematic watchlist, track watch progress, rate and review movies, and organize pre-loaded standard blockbusters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
